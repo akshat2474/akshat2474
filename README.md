@@ -18,8 +18,8 @@
   </a>
   <br><br>
   <!-- Portfolio Website Link -->
- <a href="https://akshat-portfolio-ten-kappa.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/🌟_Portfolio-FF6B6B?style=for-the-badge&logoColor=white" alt="Portfolio">
+ <a href="https://akshat-portfolio-59xnlsmpb-akshat2474s-projects.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/_Portfolio-FF6B6B?style=for-the-badge&logoColor=white" alt="Portfolio">
   </a>
   <!-- LinkedIn Badge -->
   <a href="https://www.linkedin.com/in/akshat-singh-48a03b312/" target="_blank">
